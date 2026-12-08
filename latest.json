@@ -1,0 +1,11 @@
+{
+    "versionCode":  4,
+    "versionName":  "0.2.0",
+    "apkUrl":  "https://karussiddu.github.io/kanda-releases/downloads/kanda-0.2.0.apk",
+    "sha256":  "1086e20220061d388adf6a43ccf2b0c060da3a1af3f3230462aea9b9e79b04f7",
+    "sizeBytes":  2312397,
+    "publishedAt":  "2026-12-08",
+    "releaseNotes":  [
+                         "First release with automatic updates"
+                     ]
+}
