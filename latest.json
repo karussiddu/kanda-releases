@@ -1,14 +1,13 @@
 {
-    "versionCode":  5,
-    "versionName":  "0.2.1",
-    "apkUrl":  "https://karussiddu.github.io/kanda-releases/downloads/kanda-0.2.1.apk",
-    "sha256":  "3e3e6c2b1104b3696a1731c29345c0236ed499a496981277c6813a8f879857ed",
-    "sizeBytes":  2312397,
-    "publishedAt":  "2026-12-08",
+    "versionCode":  6,
+    "versionName":  "0.3.0",
+    "apkUrl":  "https://karussiddu.github.io/kanda-releases/downloads/kanda-0.3.0.apk",
+    "sha256":  "3459e1bb3f1ada1d19804423cefb384968b173a8d9182bc106030cb68db837cf",
+    "sizeBytes":  2345237,
+    "publishedAt":  "2026-12-09",
     "releaseNotes":  [
                          "First release with automatic updates",
-                         "Faster calendar",
-                         "New cute messages",
+                         "Phone calendar sync and holiday import",
                          "Bug fixes"
                      ]
 }
