@@ -1,11 +1,12 @@
 {
-    "versionCode":  7,
-    "versionName":  "1.0.0",
-    "apkUrl":  "https://karussiddu.github.io/kanda-releases/downloads/kanda-1.0.0.apk",
-    "sha256":  "66ac9bc0865cd1cc6cc8012acd6dd98d61d7c736bd226f915ee533566845fb1c",
+    "versionCode":  8,
+    "versionName":  "1.1.0",
+    "apkUrl":  "https://karussiddu.github.io/kanda-releases/downloads/kanda-1.1.0.apk",
+    "sha256":  "eda5e8ade5f34bdb3f94380bca52e08a5f848c24a25854dfce95c93104982ca3",
     "sizeBytes":  2345237,
     "publishedAt":  "2026-12-10",
     "releaseNotes":  [
-                         "Bug fixes"
+                         "Bug fixes",
+                         "New black, white and orange look and - Floating menu bar"
                      ]
 }
