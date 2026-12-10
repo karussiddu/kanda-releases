@@ -1,12 +1,12 @@
 {
-    "versionCode":  9,
-    "versionName":  "1.1.1",
-    "apkUrl":  "https://karussiddu.github.io/kanda-releases/downloads/kanda-1.1.1.apk",
-    "sha256":  "0d1b4c277a61166050caf23476a0dddf4828f9d86ef945f54ce14e64c8fffd09",
-    "sizeBytes":  2345237,
+    "versionCode":  10,
+    "versionName":  "1.1.2",
+    "apkUrl":  "https://karussiddu.github.io/kanda-releases/downloads/kanda-1.1.2.apk",
+    "sha256":  "6a01991f45bacc9da7bb783b82c6819038f8159113059d01f22a30aa845a01b7",
+    "sizeBytes":  2408097,
     "publishedAt":  "2026-12-10",
     "releaseNotes":  [
                          "Bug fixes",
-                         "Floating cards and - New Home screen"
+                         "Pink accent and - Poppins font, plus - Tidier My Space"
                      ]
 }
