@@ -1,11 +1,12 @@
 {
-    "versionCode":  13,
-    "versionName":  "1.1.5",
-    "apkUrl":  "https://karussiddu.github.io/kanda-releases/downloads/kanda-1.1.5.apk",
-    "sha256":  "01ba38a4dbcd9349b88fa090089398c2a45b7136dd5003535f77902ed0cdc998",
-    "sizeBytes":  2465566,
+    "versionCode":  14,
+    "versionName":  "1.1.6",
+    "apkUrl":  "https://karussiddu.github.io/kanda-releases/downloads/kanda-1.1.6.apk",
+    "sha256":  "84088d26990e047ba8ae72bd4908fe49c76e25cc6d95b0b01cee6bef3216f56e",
+    "sizeBytes":  2465562,
     "publishedAt":  "2026-12-11",
     "releaseNotes":  [
+                         "I Love You chinnamma",
                          "Bug fixes",
                          "Baby pink accent with pastel choices and - Floating bar like Instagram"
                      ]
