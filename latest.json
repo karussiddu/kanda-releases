@@ -1,10 +1,10 @@
 {
-    "versionCode":  17,
-    "versionName":  "1.3.0",
-    "apkUrl":  "https://karussiddu.github.io/kanda-releases/downloads/kanda-1.3.0.apk",
-    "sha256":  "cf58d2f16c324044a0154240fbdaed80e794be489260436db161118b13eb690b",
+    "versionCode":  18,
+    "versionName":  "1.3.1",
+    "apkUrl":  "https://karussiddu.github.io/kanda-releases/downloads/kanda-1.3.1.apk",
+    "sha256":  "70fc5aea0ce1a7aececeb105ce57959b7287fd4dd174db9e3e4ab9a04ca820e1",
     "sizeBytes":  3244438,
-    "publishedAt":  "2026-12-13",
+    "publishedAt":  "2026-12-14",
     "releaseNotes":  [
                          "I Love You chinnamma",
                          "Bug fixes",
