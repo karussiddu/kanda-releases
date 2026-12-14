@@ -1,13 +1,13 @@
 {
-    "versionCode":  18,
-    "versionName":  "1.3.1",
-    "apkUrl":  "https://karussiddu.github.io/kanda-releases/downloads/kanda-1.3.1.apk",
-    "sha256":  "70fc5aea0ce1a7aececeb105ce57959b7287fd4dd174db9e3e4ab9a04ca820e1",
-    "sizeBytes":  3244438,
+    "versionCode":  19,
+    "versionName":  "1.3.2",
+    "apkUrl":  "https://karussiddu.github.io/kanda-releases/downloads/kanda-1.3.2.apk",
+    "sha256":  "cb82624cdc2511de0faa389bef57b7f03a54bf1b5551d65e41f6f1ad6446290b",
+    "sizeBytes":  3244434,
     "publishedAt":  "2026-12-14",
     "releaseNotes":  [
                          "I Love You chinnamma",
                          "Bug fixes",
-                         "Home-screen widget, - App-icon shortcuts and - Share text to KANDA."
+                         "Fix app-icon shortcuts."
                      ]
 }
