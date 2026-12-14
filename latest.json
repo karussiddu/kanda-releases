@@ -1,8 +1,8 @@
 {
-    "versionCode":  20,
-    "versionName":  "1.3.3",
-    "apkUrl":  "https://karussiddu.github.io/kanda-releases/downloads/kanda-1.3.3.apk",
-    "sha256":  "9588b03df19d0ddc76374cc5f13275dfba7b6d42d7803bf4b59b5da9ead924c0",
+    "versionCode":  21,
+    "versionName":  "1.3.4",
+    "apkUrl":  "https://karussiddu.github.io/kanda-releases/downloads/kanda-1.3.4.apk",
+    "sha256":  "9f85a6083a9f4e7f5505549bcf0fdc179a1ee86960a7e55f982ea5b96ab0ec0b",
     "sizeBytes":  3244434,
     "publishedAt":  "2026-12-14",
     "releaseNotes":  [
