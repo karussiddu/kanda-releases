@@ -1,17 +1,13 @@
 {
-    "versionCode":  24,
-    "versionName":  "1.5.0",
-    "apkUrl":  "https://karussiddu.github.io/kanda-releases/downloads/kanda-1.5.0.apk",
-    "sha256":  "ee24f0f46737979501168d1df70b950d5839b7784024c485a5943433f3070bcc",
-    "sizeBytes":  2524970,
+    "versionCode":  25,
+    "versionName":  "1.5.1",
+    "apkUrl":  "https://karussiddu.github.io/kanda-releases/downloads/kanda-1.5.1.apk",
+    "sha256":  "6938677c06eba3574eec0c5a1ff7366da4e4510756b61b3156b324772bbebb0c",
+    "sizeBytes":  2524938,
     "publishedAt":  "2026-12-23",
     "releaseNotes":  [
-                         "I Love You chinnamma",
-                         "Jobless study re",
                          "Bug fixes",
-                         "Quick add: type or say it and - Add from the + menu- Quick add: type or say it and - Add from the + menu",
-                         "Plan my day and - Tasks can say how long they take",
-                         "i miss you kandamma come off to blr",
-                         "lysmmmmm"
+                         "Send feedback button and - Housekeeping",
+                         "ur the prettiest woman ik why would i want to fight with you ra, i hate it when i fight with you"
                      ]
 }
