@@ -1,15 +1,16 @@
 {
-    "versionCode":  23,
-    "versionName":  "1.4.0",
-    "apkUrl":  "https://karussiddu.github.io/kanda-releases/downloads/kanda-1.4.0.apk",
-    "sha256":  "cda210388a3af9f9fbf07f45ab6111d2f2994acec18aa73624fb3322121cf099",
-    "sizeBytes":  2524974,
+    "versionCode":  24,
+    "versionName":  "1.5.0",
+    "apkUrl":  "https://karussiddu.github.io/kanda-releases/downloads/kanda-1.5.0.apk",
+    "sha256":  "ee24f0f46737979501168d1df70b950d5839b7784024c485a5943433f3070bcc",
+    "sizeBytes":  2524970,
     "publishedAt":  "2026-12-23",
     "releaseNotes":  [
                          "I Love You chinnamma",
                          "Jobless study re",
                          "Bug fixes",
                          "Quick add: type or say it and - Add from the + menu- Quick add: type or say it and - Add from the + menu",
+                         "Plan my day and - Tasks can say how long they take",
                          "i miss you kandamma come off to blr",
                          "lysmmmmm"
                      ]
